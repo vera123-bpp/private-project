@@ -1,0 +1,5 @@
+{
+  "aws_instance.t3.micro": 8,
+  "aws_instance.t3.medium": 30,
+  "aws_s3_bucket": 0.02
+}
