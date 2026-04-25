@@ -27,7 +27,7 @@ This repository is designed to test the cloud-cost-pr tool. When you create a PR
 
 Expected PR comment:
 ```
-## 💰 Cloud Cost Impact
+## Cloud Cost Impact
 
 **Monthly Cost Estimate:**
 
